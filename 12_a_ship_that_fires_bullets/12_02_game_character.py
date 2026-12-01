@@ -1,3 +1,5 @@
+#game character
+
 import pygame
 import sys
 
