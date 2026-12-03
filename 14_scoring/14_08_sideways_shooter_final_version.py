@@ -143,7 +143,7 @@ while True:
     bullets.update()
     aliens.update()
 
-    background = pygame.image.load("code_jam/media/space.png")
+    background = pygame.image.load("code_jam/media/background_space.png")
     screen.fill(background.get_at((0, 0)))
 
     pygame.sprite.groupcollide(
